@@ -1,0 +1,29 @@
+
+# VS Code workspace
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# C++ intermediate build files
+*.o
+*.obj
+*.ilk
+*.pdb
+*.idb
+
+# Do not upload nested Git repositories
+**/.git/
+
+# Do not upload credentials
+.env
+.env.*
+!.env.example
